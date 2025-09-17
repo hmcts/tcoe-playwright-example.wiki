@@ -25,8 +25,6 @@ To use this script, you must have the following tools installed and configured o
   * **Yarn**: The Yarn package manager.
   * **Azure CLI**: The Azure command-line interface, which the script uses to communicate with Key Vault.
       * **Installation for macOS**: `brew install azure-cli`
-  * **JQ**: A lightweight command-line JSON processor.
-      * **Installation for macOS**: `brew install jq`
   * **Authenticated Azure Session**: You must be logged into your Azure account via the CLI by running `az login`.
 
 -----
