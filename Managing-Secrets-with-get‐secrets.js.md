@@ -80,3 +80,5 @@ Follow these steps when adding a new secret to your project:
 6.  Run the `yarn get-secrets` script locally for the relevant Key Vault(s) to confirm it works correctly.
 
 **Note**: Remember to perform these steps for both AAT and DEMO environments if the secret is needed in both.
+
+Link to script in playwight common library: https://github.com/hmcts/playwright-common/blob/master/src/scripts/get-secrets.js
